@@ -1,14 +1,16 @@
-import java.util.ArrayList;
-import java.util.HashSet;
-import java.util.List;
-import java.util.Set;
+import java.util.*;
 
 public class Main {
     public static void main(String[] args) {
         System.out.println("Train Conist Management App");
-        Set<String> boogies = new HashSet<>();
-        boogies.add("BG101");boogies.add("BG102");boogies.add("BG103");boogies.add("BG104");boogies.add("BG101");boogies.add("BG102");
-        System.out.println("Boogies Id After Insertion \n"+boogies);
+        List<String> trainConsist= new LinkedList<>();
+        trainConsist.add("Engine");trainConsist.add("Sleeper");trainConsist.add("AC");trainConsist.add("Cargo");trainConsist.add("Guard");
+        System.out.println("Initial Train Cosist: \n"+ trainConsist);
+        trainConsist.add(2,"PantryCar");
+        System.out.println("After inserting Pantry car \n"+ trainConsist);
+        trainConsist.removeLast();
+        trainConsist.removeFirst();
+        System.out.println("After Removing First and Last bogie \n"+ trainConsist);
 
 
 
