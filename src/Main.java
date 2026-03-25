@@ -3,12 +3,9 @@ import java.util.*;
 public class Main {
     public static void main(String[] args) {
         System.out.println("Train Conist Management App");
-        LinkedHashSet<Object> formation= new LinkedHashSet<>();
-        formation.add("Engine");formation.add("Sleeper");formation.add("AC");formation.add("Cargo");formation.add("Guard");
-        System.out.println("Final Train  formation  \n"+ formation);
-
-
-
+        Map<String,Integer> capacityMap= new HashMap<>();
+        capacityMap.put("First Class",24);capacityMap.put("Cargo",120);capacityMap.put("Sleeper",72);capacityMap.put("AC Chair",66);
+        System.out.println("Final Train  formation  \n"+ capacityMap);
 
 
     }
