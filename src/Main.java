@@ -12,10 +12,6 @@ public class Main {
         trainConsist.removeFirst();
         System.out.println("After Removing First and Last bogie \n"+ trainConsist);
 
-
-
-
-
     }
 
 }
