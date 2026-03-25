@@ -9,11 +9,6 @@ public class Main {
         Set<String> boogies = new HashSet<>();
         boogies.add("BG101");boogies.add("BG102");boogies.add("BG103");boogies.add("BG104");boogies.add("BG101");boogies.add("BG102");
         System.out.println("Boogies Id After Insertion \n"+boogies);
-
-
-
-
-
     }
 
 }
