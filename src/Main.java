@@ -7,10 +7,6 @@ public class Main {
         formation.add("Engine");formation.add("Sleeper");formation.add("AC");formation.add("Cargo");formation.add("Guard");
         System.out.println("Final Train  formation  \n"+ formation);
 
-
-
-
-
     }
 
 }
